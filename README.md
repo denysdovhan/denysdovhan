@@ -15,4 +15,4 @@ At work, I specialize in developing and configuring tools for frontend developme
 I contribute to the community in a form of open-source projects, public speaking, organizing conferences, meetups, and workshops, writing articles and tutorials.
 
 <!-- Tracking pixel -->
-![](https://analytics.denysdovhan.com/p/oitMplrVL)
+<img src="https://analytics.denysdovhan.com/p/oitMplrVL" />
